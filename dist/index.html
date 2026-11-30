@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用一張表記錄想試的香水、試香心得和購買意願。">
+  <title>香水試香筆記</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./perfumes.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#journal">跳到試香清單</a>
+  <header class="hero">
+    <div class="shell hero-content">
+      <div>
+        <h1>香水試香筆記</h1>
+        <p>記下想試的香水，留住每一次試香的感受。</p>
+      </div>
+      <dl class="totals" aria-label="清單統計">
+        <div><dt>想試香</dt><dd id="wishlist-total">0</dd></div>
+        <div><dt>已試香</dt><dd id="tested-total">0</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <main class="shell" id="journal">
+    <section aria-labelledby="journal-title">
+      <div class="section-header">
+        <div>
+          <h2 id="journal-title">我的試香清單</h2>
+          <p id="sample-note">品項、價格、地點與心得皆為示範資料。</p>
+        </div>
+        <p class="result-count" id="result-count" role="status"></p>
+      </div>
+
+      <form class="filters" id="filters" role="search" aria-label="篩選香水">
+        <label>搜尋
+          <input id="query" type="search" placeholder="品牌、香水名稱、香材或試香地" autocomplete="off">
+        </label>
+        <label>香調
+          <select id="family"><option value="">所有香調</option></select>
+        </label>
+        <label>試香狀態
+          <select id="status">
+            <option value="">所有狀態</option>
+            <option>想試香</option>
+            <option>已試香</option>
+          </select>
+        </label>
+        <button type="reset">清除篩選</button>
+      </form>
+
+      <div class="table-wrap" id="table-wrap">
+        <table aria-label="香水試香筆記">
+          <thead>
+            <tr>
+              <th scope="col">品牌／香水</th>
+              <th scope="col">香調</th>
+              <th scope="col">試香狀態</th>
+              <th scope="col">價格／容量</th>
+              <th scope="col">官網</th>
+              <th scope="col">試香地</th>
+              <th scope="col">我的感受</th>
+              <th scope="col">購買意願</th>
+            </tr>
+          </thead>
+          <tbody id="perfume-rows"></tbody>
+        </table>
+      </div>
+      <p class="empty" id="empty" hidden>沒有符合的香水。可以換個關鍵字或清除篩選。</p>
+      <noscript><p>請開啟 JavaScript 以查看與篩選清單。</p></noscript>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+const perfumes = [
+  {
+    id: "woodlight-forest", brand: "木日製香", name: "午後森林",
+    concentration: "EDP", officialUrl: "",
+    price: { amount: 1680, currency: "TWD", sizeMl: 30, market: "台灣", checkedOn: "", sourceUrl: "" },
+    trial: { city: "新竹", venue: "示範選香店", date: "", method: "試香紙" },
+    family: "木質調", notes: ["雪松", "檀木", "黑胡椒"], status: "已試香",
+    impression: "剛噴有點辛辣，半小時後變成乾燥的木頭味。後調比前調更喜歡。",
+    decision: "想再試一次", example: true,
+  },
+  {
+    id: "little-garden-breeze", brand: "小花房", name: "曬過的白襯衫",
+    concentration: "", officialUrl: "", price: null, trial: null,
+    family: "花香調", notes: ["橙花", "茉莉", "白麝香"], status: "想試香",
+    impression: "", decision: "", example: true,
+  },
+  {
+    id: "noon-lab-peel", brand: "午前香室", name: "柚子皮",
+    concentration: "EDT", officialUrl: "",
+    price: { amount: 2200, currency: "TWD", sizeMl: 50, market: "台灣", checkedOn: "", sourceUrl: "" },
+    trial: { city: "台中", venue: "示範百貨香氛櫃", date: "", method: "肌膚" },
+    family: "柑橘調", notes: ["柚子", "佛手柑", "苦橙葉"], status: "已試香",
+    impression: "一開始像剝柚子時聞到的清苦味。天氣熱時噴起來很清爽。",
+    decision: "考慮小容量", example: true,
+  },
+  {
+    id: "blue-mist-tea", brand: "青霧香房", name: "窗邊焙茶",
+    concentration: "", officialUrl: "", price: null, trial: null,
+    family: "茶香調", notes: ["焙茶", "無花果葉", "雪松"], status: "想試香",
+    impression: "", decision: "", example: true,
+  },
+  {
+    id: "amber-letter-latte", brand: "琥珀來信", name: "半糖拿鐵",
+    concentration: "EDP", officialUrl: "",
+    price: { amount: 1600, currency: "TWD", sizeMl: 30, market: "台灣", checkedOn: "", sourceUrl: "" },
+    trial: { city: "", venue: "在家試香", date: "", method: "肌膚" },
+    family: "柔和美食調", notes: ["咖啡", "香草", "安息香"], status: "已試香",
+    impression: "聞得到咖啡，過一會兒香草變得很明顯。對我來說偏甜。",
+    decision: "暫時不買", example: true,
+  },
+  {
+    id: "little-garden-dew", brand: "小花房", name: "晨露玫瑰",
+    concentration: "", officialUrl: "", price: null, trial: null,
+    family: "花香調", notes: ["玫瑰", "梨", "白麝香"], status: "想試香",
+    impression: "", decision: "", example: true,
+  },
+];
